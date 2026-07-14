@@ -159,7 +159,7 @@ Student-Performance-Prediction/
 Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/Student-Performance-Prediction.git
+git clone https://github.com/Jatinsinh2006/Student-Performance-Prediction.git
 ```
 
 Go to project folder

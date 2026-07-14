@@ -1,0 +1,5 @@
+Rank,Model,MAE,MSE,RMSE,R2,Train Score,Test Score
+1,Linear Regression,0.4443,3.2379,1.7994,0.7709,0.7169,0.7709
+2,Gradient Boosting,0.7883,3.7554,1.9379,0.7343,0.7447,0.7343
+3,Random Forest,1.0808,4.7201,2.1726,0.6661,0.9485,0.6661
+4,Decision Tree,1.6172,9.2496,3.0413,0.3456,1.0,0.3456
